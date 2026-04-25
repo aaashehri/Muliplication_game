@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أبطال الضرب - لعبة الصف الثالث</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>🎮 أبطال الضرب</h1>
+    <p>لعبة ممتعة لتعليم جدول الضرب لطلاب الصف الثالث في السعودية</p>
+  </header>
+
+  <main class="game-card">
+    <section class="controls">
+      <label for="tableSelect">اختر جدول الضرب:</label>
+      <select id="tableSelect">
+        <option value="2">جدول 2</option>
+        <option value="3">جدول 3</option>
+        <option value="4">جدول 4</option>
+        <option value="5">جدول 5</option>
+        <option value="6">جدول 6</option>
+        <option value="7">جدول 7</option>
+        <option value="8">جدول 8</option>
+        <option value="9">جدول 9</option>
+        <option value="10">جدول 10</option>
+      </select>
+      <button id="startBtn">ابدأ اللعبة</button>
+    </section>
+
+    <section id="status" class="status hidden">
+      <div>⭐ النقاط: <span id="score">0</span></div>
+      <div>❤️ المحاولات المتبقية: <span id="lives">3</span></div>
+      <div>🏅 أفضل نتيجة: <span id="bestScore">0</span></div>
+    </section>
+
+    <section id="questionBox" class="question-box hidden">
+      <h2 id="questionText">2 × 3 = ؟</h2>
+      <div class="answer-row">
+        <input id="answerInput" type="number" placeholder="اكتب الإجابة" inputmode="numeric" />
+        <button id="submitBtn">تحقق</button>
+      </div>
+      <p id="feedback" class="feedback"></p>
+    </section>
+
+    <section id="endBox" class="end-box hidden">
+      <h2>أحسنت 👏</h2>
+      <p id="endMessage"></p>
+      <button id="restartBtn">العب مرة أخرى</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>مصمم لبيئة تعليمية آمنة وممتعة للأطفال في المملكة العربية السعودية 🇸🇦</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
